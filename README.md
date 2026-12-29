@@ -165,9 +165,11 @@ with [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader/rel
 
 <br>
 
-<img width="2560" height="900" alt="image" src="https://github.com/user-attachments/assets/3d54540e-59ed-4f1a-9ca6-31b2a2bbdfec" />
+<img width="2543" height="1061" alt="image" src="https://github.com/user-attachments/assets/f3ef59d8-1bc8-45fa-96de-f0bcd4099de5" />
 
-<img width="1909" height="665" alt="image" src="https://github.com/user-attachments/assets/c6d08808-330b-44fa-8d93-da17a1c0e65f" />
+
+<img width="2538" height="1071" alt="image" src="https://github.com/user-attachments/assets/8bd33c51-6b99-4b8c-84e8-a34fe3b2d46e" />
+
 
 
 </div>
