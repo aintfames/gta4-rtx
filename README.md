@@ -9,7 +9,10 @@ Compatible with __Grand Theft Auto IV: The Complete Edition (1.2.0.59)__
 
 **Feel free to join the discord server: https://discord.gg/FMnfhpfZy9**
 
-<img width="1900" height="800" alt="image" src="https://github.com/user-attachments/assets/8608d1d7-5228-41c7-a62f-6335f38082f2" />
+<img width="2557" height="1077" alt="image" src="https://github.com/user-attachments/assets/39096557-6007-4fd0-8d7b-4e4cb27454ac" />
+
+<img width="2548" height="1078" alt="image" src="https://github.com/user-attachments/assets/0fe1d53b-7db3-4958-8a6e-b0cb9851f783" />
+
 
 <br>
 
