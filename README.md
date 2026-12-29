@@ -94,8 +94,9 @@ with [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader/rel
 
 <div align="center" markdown="1"> 
 
-<img width="1909" height="665" alt="image" src="https://github.com/user-attachments/assets/44471efe-594a-4498-a18a-66172395369a" />
-<img width="1909" height="665" alt="image" src="https://github.com/user-attachments/assets/33d1abef-61c0-4636-860d-4680c82e9c8b" />
+<img width="2549" height="1073" alt="image" src="https://github.com/user-attachments/assets/4e09630c-7e88-484f-bdea-ab492631994f" />
+<img width="2554" height="1076" alt="image" src="https://github.com/user-attachments/assets/75213750-155e-44f1-b2d2-f9a901aae892" />
+
 
 </div>
 
