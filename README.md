@@ -52,7 +52,8 @@ This means that the performance you'll see in certain places is not entirely due
 The mod comes with a custom [Remix Runtime](https://github.com/xoxor4d/dxvk-remix/tree/game/gta4_atmos10_nr2) required for a few game specific features,   
 with [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases/tag/v9.0.0) to load the Compatibility Mod itself and a custom fork of [FusionFix](https://github.com/xoxor4d/GTAIV.EFLC.FusionFix.RTXRemix) tailored for RTX-Remix.
 
-<img width="1909" height="665" alt="image" src="https://github.com/user-attachments/assets/9dd7646a-07f9-449b-b123-6f7f1a39404d" />
+<img width="1900" height="800" alt="image" src="https://github.com/user-attachments/assets/c7872eb9-be69-477c-ae61-25877755ddb0" />
+
 
 
 </div>
